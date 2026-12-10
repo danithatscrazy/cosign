@@ -7,6 +7,10 @@ a { color:inherit; text-decoration:none; }
 img { max-width:100%; }
 .wrap { max-width:1200px; margin:0 auto; padding:0 16px; }
 .narrow { max-width:760px; padding-top:32px; }
+:root { --lila-verlauf:linear-gradient(90deg,#c084fc,#7c3aed,#a855f7); }
+nav a:hover, nav a.active, .card:hover h3, .alle:hover, footer a:hover {
+  background:var(--lila-verlauf); -webkit-background-clip:text; background-clip:text;
+  color:transparent; -webkit-text-fill-color:transparent; }
 
 /* Header */
 header { position:sticky; top:0; z-index:10; background:#000; border-bottom:2px solid #fff; }
@@ -17,7 +21,6 @@ header { position:sticky; top:0; z-index:10; background:#000; border-bottom:2px 
 .bar.reverse { flex-direction:row-reverse; }
 .search input { background:#111; color:#fff; border:1px solid #333; padding:8px 12px; font-size:16px; max-width:100%; }
 nav { display:flex; gap:24px; overflow-x:auto; padding-bottom:10px; font-size:13px; font-weight:700; text-transform:uppercase; }
-nav a:hover, nav a.active { color:var(--accent); }
 body[data-page="home"] .bar .logo { opacity:0; transition:opacity .3s; }
 body[data-page="home"].scrolled .bar .logo { opacity:1; }
 
@@ -44,14 +47,12 @@ body[data-page="home"].scrolled .bar .logo { opacity:1; }
 .rubrik h2 { font-size:clamp(44px,9vw,120px); font-weight:900; letter-spacing:-.04em; line-height:1; text-transform:uppercase; margin-bottom:32px; }
 .nr { color:var(--accent); font-weight:800; letter-spacing:.2em; font-size:14px; }
 .alle { display:inline-block; margin-top:32px; font-weight:800; text-transform:uppercase; font-size:14px; border-bottom:2px solid var(--accent); padding-bottom:2px; }
-.alle:hover { color:var(--accent); }
 .leer { color:var(--muted); }
 
 /* Karten */
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:28px 20px; align-content:start; }
 .card { display:block; }
 .card h3 { line-height:1.15; margin:6px 0; letter-spacing:-.3px; }
-.card:hover h3 { text-decoration:underline; }
 .card p, small { color:var(--muted); font-size:14px; }
 .tag { color:var(--accent); font-size:12px; font-weight:800; text-transform:uppercase; }
 .visual { aspect-ratio:3/2; overflow:hidden; margin-bottom:8px; }
