@@ -2,7 +2,7 @@
 const SITE = {
   name: "DEIN",
   accent: "MAG",
-  logo: "logo.png",  // Pfad zu eurem Logo, z. B. "logo.png" (leer = Text)
+  logo: "logo.svg",  // Pfad zu eurem Logo, z. B. "logo.png" (leer = Text)
   logoRechts: true,  // true = Logo rechts, Suche links
   categories: ["News", "Features", "Reviews", "Releases", "Culture", "Events"],
   claim: "Hip-Hop · R&B · Culture",
