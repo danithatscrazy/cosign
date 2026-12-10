@@ -9,7 +9,7 @@ img { max-width:100%; }
 .narrow { max-width:760px; padding-top:32px; }
 
 /* Header */
-header { position:sticky; top:0; z-index:10; background:#000; border-bottom:2px solid var(--accent); }
+header { position:sticky; top:0; z-index:10; background:#000; border-bottom:2px solid #fff; }
 .bar { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding-top:12px; padding-bottom:12px; }
 .logo { font-size:26px; font-weight:900; letter-spacing:-1px; }
 .logo b { color:var(--accent); }
