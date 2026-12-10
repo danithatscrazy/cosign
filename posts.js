@@ -6,7 +6,7 @@ const SITE = {
   logoRechts: true,  // true = Logo rechts, Suche links
   categories: ["News", "Features", "Reviews", "Releases", "Culture", "Events"],
   claim: "Hip-Hop · R&B · Culture",
-  instagram: "https://instagram.com/"
+  instagram: "https://instagram.com/cosign_collective"
 };
 
 // Neuer Beitrag = neuen Block kopieren. "id" muss eindeutig sein.
